@@ -7,9 +7,11 @@
 | ------------- |:-------------:|:-------------:|
 |/ccsetup|**(Admin Command)** Initial setup command.|craftconomy.setup|
 |/craftconomy|Shows the config command help.| TODO |
+|/craftconomy reload|**(Admin Command)** Reloads the plugin.|craftconomy.config.reload|
 |/craftconomy bankprice <Amount>|**(Admin Command)** Change the creation price of a bank account.| craftconomy.config.bankprice |
 |/craftconomy holdings <Amount>|**(Admin Command)** Set the default amoutn of money in a player account.|craftconomy.config.holdings|
 |/craftconomy format <long/small/sign/majoronly>|**(Admin Command)** Sets the display format.| craftconomy.config.longmode (Unsure)|
+|/craftconomy clearlog <Time in days>|**(Admin Command)** Clear the log table from entries olders than the value provided.|craftconomy.config.clearlog|
 
 ## Money
 ### Player Money Commands
