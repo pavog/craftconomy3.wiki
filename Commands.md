@@ -27,6 +27,13 @@
 ||Allow the display of other player log.|craftconomy.money.log.others|
 |`/money exchange <Current Currency> <New Currency> <Amount>`|Exchange money from one currency to another.|craftconomy.money.exchange|
 
+## Pay
+### Short version of `/money pay`
+|Command|Description|Permission|
+| ------------- |:-------------:|:-------------:|
+|`/pay <PlayerName> <Amount>`|Send money to someone.|craftconomy.money.pay|
+
+
 ### Money Admin Commands
 |Command|Description|Permission|
 | ------------- |:-------------:|:-------------:|
